@@ -1,0 +1,7 @@
+.env
+*.docx
+*.xlsx
+__pycache__/
+.DS_Store
+praktika_1_jokes/jokes_corpus.txt
+
